@@ -66,7 +66,7 @@ Skills for working with complex file formats:
 
 ## Community Skills
 
-More community skills coming soon! Submit a PR to add your skill.
+- **[kling-ai](https://github.com/klingai-tech/claude-plugin)** - Official Kling AI Global skills (`kling-ai`, `kling-ai-generate-image`, `kling-ai-generate-video`) and OAuth 2.1 remote MCP plugin for generating and editing videos, images, and reusable Elements
 
 
 
