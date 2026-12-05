@@ -74,6 +74,8 @@ More community skills coming soon! Submit a PR to add your skill.
 
 
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge/tree/main/skills/viralforge) - Analyze local video structure and export editable projects through CLI and MCP.
 ## Contributing
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
 
