@@ -66,7 +66,7 @@ Skills for working with complex file formats:
 
 ## Community Skills
 
-More community skills coming soon! Submit a PR to add your skill.
+- **[storytelling-for-startups](https://github.com/BSanroma/storytelling-for-startups/tree/main/skills/storytelling-for-startups)** - Guide founders from human transformation to credible, audience-specific startup narratives.
 
 
 
