@@ -66,7 +66,9 @@ Skills for working with complex file formats:
 
 ## Community Skills
 
-More community skills coming soon! Submit a PR to add your skill.
+- **[humanpen / humanpen-skill](https://github.com/humanpen/humanpen-skill)** - Document-level Agent Skill that rewrites whole DOCX/PPTX in place in the original language across 35 languages including Arabic (native rewrite, not machine translation); preserves formatting, tables, and citations. Site: https://humanpen.net/?utm_source=github_awesome&utm_medium=skill&utm_campaign=awesome-claude-skills
+
+More community skills welcome — submit a PR to add yours.
 
 
 
