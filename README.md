@@ -66,7 +66,7 @@ Skills for working with complex file formats:
 
 ## Community Skills
 
-More community skills coming soon! Submit a PR to add your skill.
+- **[build-rattle](https://github.com/Devanshupardeshi/understanding-rattle/tree/main/skills/build-rattle)** - Helps AI agents build complete applications in Rattle using 11 chapters on design, implementation, AnTT proofs and testing.
 
 
 
