@@ -74,6 +74,8 @@ More community skills coming soon! Submit a PR to add your skill.
 
 
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) - Plan source-grounded study sessions with permission-gated actions and hints before answers.
 ## Contributing
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
 
