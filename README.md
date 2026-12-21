@@ -68,6 +68,8 @@ Skills for working with complex file formats:
 
 More community skills coming soon! Submit a PR to add your skill.
 
+- **[leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills)** - GTM skills for Claude and other agents: build B2B prospect lists, enrich and verify contacts, research accounts, and keep CRM records clean.
+
 
 
 
