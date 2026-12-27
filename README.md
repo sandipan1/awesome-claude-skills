@@ -68,6 +68,8 @@ Skills for working with complex file formats:
 
 More community skills coming soon! Submit a PR to add your skill.
 
+- **[Mary4Beauty](https://github.com/Mary4Beauty/mary4beauty-skills/tree/main/skills/mary4beauty)** - Find current treatment prices, first-visit information, directions, and official booking links for a beauty studio.
+
 
 
 
